@@ -8,7 +8,6 @@ MODEL (simple)
 
 
 
-
 MODEL (dynamic)
 
 
