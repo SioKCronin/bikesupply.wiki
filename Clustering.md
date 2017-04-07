@@ -1,0 +1,1 @@
+While I'm holding off on this for the timebeing, I'm interested in how I might train an algorithm to view the shifting states of bike docking as a clustering problem. 
